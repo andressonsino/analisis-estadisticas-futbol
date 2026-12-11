@@ -255,3 +255,9 @@ service_account.json
 # ─── Carpetas internas ────────────────────────────────────────────────────────
 _notas/
 _privado/
+
+# ─── Videos y multimedia ──────────────────────────────────────────────────────
+*.mp4
+*.mov
+*.mkv
+*.avi
